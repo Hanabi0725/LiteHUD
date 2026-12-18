@@ -1,0 +1,8 @@
+# Runtime configuration & build artifacts
+LiteHUD.ini
+LiteHUD.exe
+*.pdb
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
